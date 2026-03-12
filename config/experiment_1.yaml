@@ -1,0 +1,125 @@
+experiment_id: experiment_1
+
+simulations_n: 5000
+years_n: 20
+seed: 42
+yearly_savings_threshold: 20000
+
+experiment_config:
+  annual_contributions:
+    self_401K: 2000
+    spouse_401K: 2000
+    excess_401K: 10000
+    employer_401K: 2000
+    bonus_leftover: 2000
+
+  salaries:
+    self_salary: 2000
+    spouse_salary: 2000
+
+  one_time:
+    index_fund: 2000
+    stocks: 2000
+    self_401K: 2000
+    spouse_401K: 2000
+
+  monthly_expenses:
+    rent: 350
+    electricity: 20
+    phone: 15
+    internet: 10
+    car_insurance: 20
+    car_payment: 100
+    car_gas: 20
+    cleaning: 20
+    grocery: 20
+    medical: 10
+    discretionary: 10
+    
+  
+  baseline_ror:
+    conservative:
+      sp500: 0.06
+      equity: 0.08
+      401K: 0.055
+    
+    base:
+      sp500: 0.07
+      equity: 0.1
+      401K: 0.065
+
+  portfolio_variance:
+    sp500:
+      mean: 0.08
+      std: 0.18
+
+
+    equity:
+      mean: 0.09
+      std: 0.22
+
+    401K:
+      mean: 0.08
+      std: 0.145
+
+  regimes:
+  # Normal is same as portfolio variance. Replicated for consistency and readability. Please ensure that these are always in sync.
+    normal:
+      sp500:
+        mean: 0.08
+        std: 0.18
+
+
+      equity:
+        mean: 0.09
+        std: 0.22
+
+      401K:
+        mean: 0.08
+        std: 0.145
+
+    bull:
+      sp500:
+        mean: 0.14
+        std: 0.13
+
+      equity:
+        mean: 0.18
+        std: 0.17
+
+      401K:
+        mean: 0.11
+        std: 0.11
+
+    stagnation:
+      sp500:
+        mean: 0.02
+        std: 0.14
+
+      equity:
+        mean: 0.03
+        std: 0.18
+
+      401K:
+        mean: 0.03
+        std: 0.11
+
+    crisis:
+      sp500:
+        mean: -0.22
+        std: 0.36
+
+      equity:
+        mean: -0.35
+        std: 0.50
+
+      401K:
+        mean: -0.12
+        std: 0.25
+
+  correlations:
+    sp500_401K: 0.55
+    sp500_equity: 0.75
+    401K_equity: 0.45
+  
+

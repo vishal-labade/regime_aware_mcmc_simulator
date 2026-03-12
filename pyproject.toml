@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finance_planning"
+version = "0.1.0"
+description = "Simple experiment-system boilerplate (config-driven runs + JSONL logging + reporting)."
+requires-python = ">=3.9"
+dependencies = [
+  "pyyaml>=6.0",
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "seaborn",
+  "tabulate"
+
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & artifacts
+data/
+models/
+# logs/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.pkl
+*.pdf
+
+# ML / DL
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Keep
+!git*

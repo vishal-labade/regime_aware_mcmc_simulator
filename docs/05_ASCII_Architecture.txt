@@ -1,0 +1,77 @@
+                        +----------------------+
+                        |  run_experiment.py   |
+                        |  (experiment runner) |
+                        +----------+-----------+
+                                   |
+                                   v
+                    +-------------------------------+
+                    |        Simulation Engine       |
+                    +-------------------------------+
+                    |                               |
+        +-----------+-----------+-------------------+-----------+
+        |                       |                               |
+        v                       v                               v
+
++------------------+  +-------------------+  +------------------------+
+| naive_simulation |  | baseline_sim      |  | conservative_baseline  |
+| constant CAGR    |  | normal returns    |  | lower-return scenario  |
++------------------+  +-------------------+  +------------------------+
+
+                       +-------------------+
+                       | markov_simulation |
+                       | regime switching  |
+                       +-------------------+
+
+                       +------------------------+
+                       | semi_markov_simulation |
+                       | regime + duration      |
+                       +------------------------+
+
+
+                                   |
+                                   v
+
+                        +---------------------+
+                        | contributions.py    |
+                        | yearly contributions|
+                        +---------------------+
+
+                                   |
+                                   v
+
+                        +---------------------+
+                        | utilities.py        |
+                        | helper functions    |
+                        +---------------------+
+
+                                   |
+                                   v
+
+                        +---------------------+
+                        | logging_jsonl.py    |
+                        | experiment logs     |
+                        +---------------------+
+
+                                   |
+                                   v
+
+                      +-------------------------+
+                      | summary.py              |
+                      | aggregation + statistics|
+                      +-------------------------+
+
+                                   |
+                                   v
+
+                        +----------------------+
+                        | plotting.py          |
+                        | wealth visualizations|
+                        +----------------------+
+
+                                   |
+                                   v
+
+                         +------------------+
+                         | Reports & Plots  |
+                         | JSONL / CSV / MD |
+                         +------------------+
