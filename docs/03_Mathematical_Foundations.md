@@ -11,7 +11,7 @@ C_t = contribution at year t
 
 The wealth update equation is:
 
-W_{t+1} = W_t (1 + r_t) + C_t
+$$ W_{t+1} = W_t (1 + r_t) + C_t $$
 
 ---
 
@@ -31,7 +31,7 @@ $$ W_t = W_0 (1+r)^t + sum(C_i (1+r)^{t-i}) $$
 
 Returns follow a normal distribution.
 
-r_t ~ N(mu, sigma^2)
+$$ r_t = N(mu, sigma^2) $$
 
 Where:
 
@@ -44,7 +44,7 @@ sigma = volatility
 
 Market state S_t follows a Markov chain.
 
-P(S_{t+1}=j | S_t=i) = P_ij
+$$ P(S_{t+1}=j | S_t=i) = P_ij $$
 
 Transition matrix example:
 
@@ -56,7 +56,7 @@ Transition matrix example:
 
 Returns depend on state:
 
-r_t | S_t ~ N(mu_{S_t}, sigma_{S_t})
+$$ r_t | S_t ~ N(mu_{S_t}, sigma_{S_t}) $$
 
 ---
 
@@ -66,7 +66,7 @@ Unlike Markov models, state duration matters.
 
 Each state has a duration distribution:
 
-D_s ~ Distribution(parameters)
+$$ D_s ~ Distribution(parameters) $$
 
 Example:
 
@@ -96,12 +96,12 @@ Typical statistics include:
 
 Mean final wealth
 
-E[W_T]
+$$ E[W_T] $$
 
 Probability of shortfall:
 
-P(W_T < target)
+$$ P(W_T < target) $$
 
 Percentile outcomes:
 
-P10, P50, P90
+`P10, P50, P90`

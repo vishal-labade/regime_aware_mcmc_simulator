@@ -43,6 +43,17 @@ Example:
 
 This produces more realistic long‑term market cycles.
 
+## Model Comparison:
+
+| Model        | Return Type            | Regimes | Volatility | Correlations |
+| ------------ | ---------------------- | ------- | ---------- | ------------ |
+| Baseline     | constant CAGR          | ❌       | ❌          | ❌            |
+| Conservative | lower CAGR             | ❌       | ❌          | ❌            |
+| Naive        | Normal distribution    | ❌       | ✔          | ❌            |
+| Markov       | regime switching       | ✔       | ✔          | ✔            |
+| Semi-Markov  | duration-aware regimes | ✔       | ✔          | ✔            |
+
+
 ## Inputs
 
 Typical inputs include:
